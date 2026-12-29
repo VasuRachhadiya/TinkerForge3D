@@ -1,0 +1,4 @@
+com.godot.game
+string godot_project_name_string
+style GodotAppMainTheme
+style GodotAppSplashTheme

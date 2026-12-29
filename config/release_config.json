@@ -1,0 +1,62 @@
+{
+  "app_name": "TinkerForge 3D: Relic Restore",
+  "package_id": "com.vasurachhadiya.tinkerforge3d",
+  "studio": "vasurachhadiya",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "environment": "debug_test",
+  "use_test_ad_ids": true,
+  "privacy_policy_url": "https://vasurachhadiya.github.io/tinkerforge3d-privacy/",
+  "support_email": "REPLACE_WITH_YOUR_SUPPORT_EMAIL@example.com",
+  "grievance_officer_email": "REPLACE_WITH_GRIEVANCE_EMAIL@example.com",
+  "cross_promo_clockwork_breach_url": "https://play.google.com/store/apps/details?id=com.vasurachhadiya.clockworkbreach",
+  "admob": {
+    "test_ids": {
+      "app_id_android": "ca-app-pub-3940256099942544~3347511713",
+      "rewarded_android": "ca-app-pub-3940256099942544/5224354917",
+      "interstitial_android": "ca-app-pub-3940256099942544/1033173712"
+    },
+    "production_ids": {
+      "app_id_android": "",
+      "rewarded_android": "",
+      "interstitial_android": ""
+    },
+    "interstitial_rules": {
+      "disabled_until_level_completed": 3,
+      "min_levels_between": 2,
+      "min_cooldown_seconds": 150
+    },
+    "child_safe_non_personalized_default": true,
+    "dpdp_2025_under_18_safe_mode": true
+  },
+  "billing": {
+    "library_target": "9.1.0",
+    "products": {
+      "remove_ads": {
+        "type": "non_consumable",
+        "fallback_price": "$2.99",
+        "grants": { "remove_ads": true }
+      },
+      "starter_forge_pack": {
+        "type": "non_consumable",
+        "fallback_price": "$4.99",
+        "grants": { "remove_ads": true, "coins": 1200, "hints": 6, "skin": "copper_forge" }
+      },
+      "blueprint_pass_monthly": {
+        "type": "subscription",
+        "fallback_price": "$2.99/mo",
+        "grants": { "daily_coins_mult": 2, "hints_daily": 3, "vip_skin": "marble" }
+      },
+      "coin_pouch_s": {
+        "type": "consumable",
+        "fallback_price": "$0.99",
+        "grants": { "coins": 600 }
+      },
+      "coin_pouch_m": {
+        "type": "consumable",
+        "fallback_price": "$2.99",
+        "grants": { "coins": 2200 }
+      }
+    }
+  }
+}

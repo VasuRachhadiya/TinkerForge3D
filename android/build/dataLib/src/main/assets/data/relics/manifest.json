@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "total_relics": 32,
+  "chapters": [
+    {
+      "chapter": 1,
+      "theme": "Horology Desk",
+      "accent": "#C99A3B",
+      "enamel": "#2A6D70",
+      "relic_ids": [
+        "ch1_01_pocket_watch",
+        "ch1_02_music_box",
+        "ch1_03_desk_metronome",
+        "ch1_04_mechanical_owl",
+        "ch1_05_compass_astrolabe",
+        "ch1_06_sunbeam_clock",
+        "ch1_07_jewel_automaton",
+        "ch1_08_grand_chronometer"
+      ]
+    },
+    {
+      "chapter": 2,
+      "theme": "Harbor Brass",
+      "accent": "#D4884B",
+      "enamel": "#294D6B",
+      "relic_ids": [
+        "ch2_01_dive_helmet",
+        "ch2_02_ship_telegraph",
+        "ch2_03_lighthouse_lens",
+        "ch2_04_steam_whistle",
+        "ch2_05_chrono_sextant",
+        "ch2_06_tide_barometer",
+        "ch2_07_bathysphere_hatch",
+        "ch2_08_leviathan_compass"
+      ]
+    },
+    {
+      "chapter": 3,
+      "theme": "Sky-Rail Express",
+      "accent": "#C85D3B",
+      "enamel": "#3F6452",
+      "relic_ids": [
+        "ch3_01_locomotive_piston",
+        "ch3_02_signal_lamp",
+        "ch3_03_telegraph_key",
+        "ch3_04_aero_propeller",
+        "ch3_05_steam_regulator",
+        "ch3_06_brass_brake_valve",
+        "ch3_07_gyro_pod",
+        "ch3_08_cloud_engine_core"
+      ]
+    },
+    {
+      "chapter": 4,
+      "theme": "Automata Vault",
+      "accent": "#E0B45A",
+      "enamel": "#5A4772",
+      "relic_ids": [
+        "ch4_01_clockwork_songbird",
+        "ch4_02_mini_hover_drone",
+        "ch4_03_retro_synth_radio",
+        "ch4_04_orrery_planetarium",
+        "ch4_05_vacuum_tube_amp",
+        "ch4_06_arcane_vault_lock",
+        "ch4_07_pocket_projection_lantern",
+        "ch4_08_sovereign_orrery"
+      ]
+    }
+  ]
+}

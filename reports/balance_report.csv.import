@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dt8nj0n7n84gm"
+
+[deps]
+
+files=["res://reports/balance_report.id.translation", "res://reports/balance_report.chapter.translation", "res://reports/balance_report.is.translation", "res://reports/balance_report.difficulty.translation", "res://reports/balance_report.archetype.translation", "res://reports/balance_report.runs.translation", "res://reports/balance_report.clear.translation", "res://reports/balance_report.avg.translation", "res://reports/balance_report.par.translation", "res://reports/balance_report.avg.translation", "res://reports/balance_report.coin.translation"]
+
+source_file="res://reports/balance_report.csv"
+dest_files=["res://reports/balance_report.id.translation", "res://reports/balance_report.chapter.translation", "res://reports/balance_report.is.translation", "res://reports/balance_report.difficulty.translation", "res://reports/balance_report.archetype.translation", "res://reports/balance_report.runs.translation", "res://reports/balance_report.clear.translation", "res://reports/balance_report.avg.translation", "res://reports/balance_report.par.translation", "res://reports/balance_report.avg.translation", "res://reports/balance_report.coin.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

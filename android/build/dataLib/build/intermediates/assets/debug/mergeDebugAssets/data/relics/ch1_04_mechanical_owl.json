@@ -1,0 +1,325 @@
+{
+  "id": "ch1_04_mechanical_owl",
+  "index": 3,
+  "chapter": 1,
+  "chapter_theme": "Horology Desk",
+  "title": "Mechanical Owl",
+  "is_boss": false,
+  "difficulty": 3,
+  "shape_type": "owl",
+  "test_run_anim": "flap",
+  "accent_color": "#C99A3B",
+  "enamel_color": "#2A6D70",
+  "par_time": 105.3,
+  "coin_reward": 149,
+  "rust_threshold": 0.93,
+  "snap_tolerance": 0.265,
+  "sub_puzzles": [
+    "rust_scrub",
+    "gear_train",
+    "tumbler_dial"
+  ],
+  "puzzle_config": {
+    "rust_scrub": {
+      "threshold": 0.93,
+      "strokes_needed": 16
+    },
+    "gear_train": {
+      "available": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "use_idler": true,
+      "target_ratio": 2.0,
+      "target_dir": 1,
+      "sol": [
+        20,
+        10
+      ]
+    },
+    "tumbler_dial": {
+      "steps": 8,
+      "rings": [
+        {
+          "id": "outer",
+          "start": 6,
+          "target": 4
+        },
+        {
+          "id": "mid",
+          "start": 7,
+          "target": 2
+        },
+        {
+          "id": "inner",
+          "start": 6,
+          "target": 3
+        }
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "bolt_1",
+      "kind": "bolt",
+      "label": "Brass Bolt 1",
+      "pos": [
+        0.481,
+        0.34,
+        0.481
+      ],
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "material": "brass",
+      "depends_on": [],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "order_layer": 0
+    },
+    {
+      "id": "bolt_2",
+      "kind": "bolt",
+      "label": "Brass Bolt 2",
+      "pos": [
+        -0.481,
+        0.34,
+        0.481
+      ],
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "material": "brass",
+      "depends_on": [],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "order_layer": 0
+    },
+    {
+      "id": "bolt_3",
+      "kind": "bolt",
+      "label": "Brass Bolt 3",
+      "pos": [
+        -0.481,
+        0.34,
+        -0.481
+      ],
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "material": "brass",
+      "depends_on": [],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "order_layer": 0
+    },
+    {
+      "id": "bolt_4",
+      "kind": "bolt",
+      "label": "Brass Bolt 4",
+      "pos": [
+        0.481,
+        0.34,
+        -0.481
+      ],
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "material": "brass",
+      "depends_on": [],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "order_layer": 0
+    },
+    {
+      "id": "pin_lock",
+      "kind": "pin",
+      "label": "Tension Pin",
+      "pos": [
+        0.0,
+        0.42,
+        0.78
+      ],
+      "size": [
+        0.12,
+        0.22,
+        0.12
+      ],
+      "material": "copper",
+      "depends_on": [],
+      "requires_solvent": false,
+      "rust_level": 0.35,
+      "order_layer": 0
+    },
+    {
+      "id": "coil_spring",
+      "kind": "spring",
+      "label": "Mainspring Coil",
+      "pos": [
+        -0.52,
+        0.26,
+        0.0
+      ],
+      "size": [
+        0.22,
+        0.28,
+        0.22
+      ],
+      "material": "steel",
+      "depends_on": [
+        "pin_lock"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.45,
+      "order_layer": 1
+    },
+    {
+      "id": "dome_glass",
+      "kind": "glass",
+      "label": "Crystal Dome",
+      "pos": [
+        0.0,
+        0.46,
+        0.0
+      ],
+      "size": [
+        1.05,
+        0.48,
+        1.05
+      ],
+      "material": "glass",
+      "depends_on": [
+        "bolt_1",
+        "bolt_2",
+        "bolt_3",
+        "bolt_4"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.0,
+      "order_layer": 1
+    },
+    {
+      "id": "snap_clip",
+      "kind": "clip",
+      "label": "Retaining Clip",
+      "pos": [
+        0.56,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        0.18,
+        0.1,
+        0.18
+      ],
+      "material": "copper",
+      "depends_on": [
+        "bolt_1"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.3,
+      "order_layer": 1
+    },
+    {
+      "id": "outer_plate",
+      "kind": "plate",
+      "label": "Enamel Faceplate",
+      "pos": [
+        0.0,
+        0.22,
+        0.0
+      ],
+      "size": [
+        1.22,
+        0.14,
+        1.22
+      ],
+      "material": "enamel",
+      "depends_on": [
+        "dome_glass",
+        "snap_clip"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.85,
+      "order_layer": 2
+    },
+    {
+      "id": "gear_drive",
+      "kind": "gear",
+      "label": "Primary Drive Gear",
+      "pos": [
+        -0.3,
+        0.18,
+        -0.14
+      ],
+      "size": [
+        0.48,
+        0.1,
+        0.48
+      ],
+      "material": "brass",
+      "depends_on": [
+        "outer_plate",
+        "coil_spring"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.8,
+      "order_layer": 3
+    },
+    {
+      "id": "gear_output",
+      "kind": "gear",
+      "label": "Crown Output Gear",
+      "pos": [
+        0.34,
+        0.18,
+        0.16
+      ],
+      "size": [
+        0.38,
+        0.1,
+        0.38
+      ],
+      "material": "copper",
+      "depends_on": [
+        "outer_plate"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.72,
+      "order_layer": 3
+    },
+    {
+      "id": "heart_core",
+      "kind": "core",
+      "label": "Relic Core",
+      "pos": [
+        0.0,
+        0.16,
+        0.0
+      ],
+      "size": [
+        0.34,
+        0.24,
+        0.34
+      ],
+      "material": "brass",
+      "depends_on": [
+        "gear_drive",
+        "gear_output"
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.9,
+      "order_layer": 4
+    }
+  ]
+}

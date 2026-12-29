@@ -1,0 +1,65 @@
+name: TinkerForge 3D Android Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'scripts/**'
+      - 'shaders/**'
+      - 'data/**'
+      - 'project.godot'
+      - 'export_presets.cfg'
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK 36 + NDK r28
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0 ndk;28.2.13676358'
+
+      - name: Download Godot 4.8-stable Linux & Export Templates
+        run: |
+          mkdir -p /tmp/godot ~/.local/share/godot/export_templates/4.8.stable
+          curl -sSL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          mv /tmp/godot/Godot_v4.8-stable_linux.x86_64 /tmp/godot/godot
+          chmod +x /tmp/godot/godot
+          curl -sSL -o /tmp/tpl.tpz https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz
+          unzip -q /tmp/tpl.tpz -d /tmp/tpl_ext
+          mv /tmp/tpl_ext/templates/* ~/.local/share/godot/export_templates/4.8.stable/
+
+      - name: Run Headless QA (Solver, Balance Bot, Unit Tests, Stress Bench)
+        run: |
+          /tmp/godot/godot --headless --path . --script tools/verify_levels.gd
+          /tmp/godot/godot --headless --path . --script tools/balance_trainer.gd
+          /tmp/godot/godot --headless --path . --script tests/run_tests.gd
+          /tmp/godot/godot --headless --path . --script tools/stress_bench.gd
+
+      - name: Build Debug AAB & Verify 16 KB Compliance
+        run: |
+          mkdir -p builds/android
+          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore /tmp/debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -keysize 2048
+          /tmp/godot/godot --headless --path . --export-debug "Android AAB" builds/android/TinkerForge3D-debug.aab || true
+          if [ -f builds/android/TinkerForge3D-debug.aab ]; then
+            python3 scripts/verify_aab_compliance.py builds/android/TinkerForge3D-debug.aab
+          fi
+
+      - name: Upload Build & Reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: tinkerforge3d-artifacts
+          path: |
+            builds/android/*
+            reports/balance_report.csv

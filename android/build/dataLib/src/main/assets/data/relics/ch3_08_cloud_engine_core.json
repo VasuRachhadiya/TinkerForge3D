@@ -1,0 +1,482 @@
+{
+  "accent_color": "#C85D3B",
+  "chapter": 3.0,
+  "chapter_theme": "Sky-Rail Express",
+  "coin_reward": 421,
+  "difficulty": 5.0,
+  "enamel_color": "#3F6452",
+  "id": "ch3_08_cloud_engine_core",
+  "index": 23.0,
+  "is_boss": true,
+  "par_time": 136.5,
+  "parts": [
+    {
+      "depends_on": [],
+      "id": "bolt_1",
+      "kind": "bolt",
+      "label": "Brass Bolt 1",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        0.651,
+        0.34,
+        0.65
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_2",
+      "kind": "bolt",
+      "label": "Brass Bolt 2",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        -0.238,
+        0.34,
+        0.889
+      ],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_3",
+      "kind": "bolt",
+      "label": "Brass Bolt 3",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        -0.889,
+        0.34,
+        0.238
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_4",
+      "kind": "bolt",
+      "label": "Brass Bolt 4",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        -0.651,
+        0.34,
+        -0.65
+      ],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_5",
+      "kind": "bolt",
+      "label": "Brass Bolt 5",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        0.238,
+        0.34,
+        -0.889
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_6",
+      "kind": "bolt",
+      "label": "Brass Bolt 6",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        0.889,
+        0.34,
+        -0.238
+      ],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "pin_lock",
+      "kind": "pin",
+      "label": "Tension Pin",
+      "material": "copper",
+      "order_layer": 0.0,
+      "pos": [
+        0.0,
+        0.42,
+        0.96
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.35,
+      "size": [
+        0.12,
+        0.22,
+        0.12
+      ]
+    },
+    {
+      "depends_on": [
+        "pin_lock"
+      ],
+      "id": "coil_spring",
+      "kind": "spring",
+      "label": "Mainspring Coil",
+      "material": "steel",
+      "order_layer": 1.0,
+      "pos": [
+        -0.52,
+        0.26,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.45,
+      "size": [
+        0.22,
+        0.28,
+        0.22
+      ]
+    },
+    {
+      "depends_on": [
+        "bolt_1",
+        "bolt_2",
+        "bolt_3",
+        "bolt_4",
+        "bolt_5",
+        "bolt_6"
+      ],
+      "id": "dome_glass",
+      "kind": "glass",
+      "label": "Crystal Dome",
+      "material": "glass",
+      "order_layer": 1.0,
+      "pos": [
+        0.0,
+        0.46,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.0,
+      "size": [
+        1.28,
+        0.48,
+        1.28
+      ]
+    },
+    {
+      "depends_on": [
+        "bolt_1"
+      ],
+      "id": "snap_clip",
+      "kind": "clip",
+      "label": "Retaining Clip",
+      "material": "copper",
+      "order_layer": 1.0,
+      "pos": [
+        0.56,
+        0.28,
+        -0.42
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.3,
+      "size": [
+        0.18,
+        0.1,
+        0.18
+      ]
+    },
+    {
+      "depends_on": [
+        "dome_glass",
+        "snap_clip"
+      ],
+      "id": "outer_plate",
+      "kind": "plate",
+      "label": "Enamel Faceplate",
+      "material": "enamel",
+      "order_layer": 2.0,
+      "pos": [
+        0.0,
+        0.22,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.85,
+      "size": [
+        1.48,
+        0.14,
+        1.48
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate",
+        "coil_spring"
+      ],
+      "id": "gear_drive",
+      "kind": "gear",
+      "label": "Primary Drive Gear",
+      "material": "brass",
+      "order_layer": 3.0,
+      "pos": [
+        -0.3,
+        0.18,
+        -0.14
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.8,
+      "size": [
+        0.48,
+        0.1,
+        0.48
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate"
+      ],
+      "id": "gear_output",
+      "kind": "gear",
+      "label": "Crown Output Gear",
+      "material": "copper",
+      "order_layer": 3.0,
+      "pos": [
+        0.34,
+        0.18,
+        0.16
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.72,
+      "size": [
+        0.38,
+        0.1,
+        0.38
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate"
+      ],
+      "id": "esc_ring",
+      "kind": "dial",
+      "label": "Escapement Ring",
+      "material": "brass",
+      "order_layer": 3.0,
+      "pos": [
+        0.0,
+        0.3,
+        -0.34
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.65,
+      "size": [
+        0.42,
+        0.1,
+        0.42
+      ]
+    },
+    {
+      "depends_on": [
+        "gear_drive",
+        "gear_output",
+        "esc_ring"
+      ],
+      "id": "heart_core",
+      "kind": "core",
+      "label": "Relic Core",
+      "material": "brass",
+      "order_layer": 4.0,
+      "pos": [
+        0.0,
+        0.16,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.9,
+      "size": [
+        0.34,
+        0.24,
+        0.34
+      ]
+    },
+    {
+      "depends_on": [
+        "heart_core"
+      ],
+      "id": "boss_halo",
+      "kind": "wing",
+      "label": "Armillary Ring",
+      "material": "brass",
+      "order_layer": 5.0,
+      "pos": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.92,
+      "size": [
+        1.56,
+        0.14,
+        1.56
+      ]
+    }
+  ],
+  "puzzle_config": {
+    "balance_align": {
+      "fixed_torque": -18.0,
+      "tolerance": 0.0,
+      "weights": [
+        {
+          "id": "w1",
+          "mass": 3.0,
+          "max": 5.0,
+          "min": 1.0,
+          "pos": 1.0,
+          "target": 4.0
+        },
+        {
+          "id": "w2",
+          "mass": 2.0,
+          "max": 5.0,
+          "min": 1.0,
+          "pos": 1.0,
+          "target": 3.0
+        }
+      ]
+    },
+    "circuit_route": {
+      "goal": [
+        2.0,
+        2.0
+      ],
+      "goal_dir": 1.0,
+      "h": 3.0,
+      "hazards": [
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "start": [
+        0.0,
+        0.0
+      ],
+      "start_dir": 3.0,
+      "tiles": [
+        {
+          "rot": 0.0,
+          "sol": 1.0,
+          "t": "I"
+        },
+        {
+          "rot": 0.0,
+          "sol": 2.0,
+          "t": "L"
+        },
+        {
+          "rot": 0.0,
+          "sol": 0.0,
+          "t": "I"
+        },
+        {
+          "rot": 1.0,
+          "sol": 0.0,
+          "t": "I"
+        },
+        {
+          "rot": 2.0,
+          "sol": 0.0,
+          "t": "L"
+        },
+        {
+          "rot": 0.0,
+          "sol": 2.0,
+          "t": "L"
+        },
+        {
+          "rot": 0.0,
+          "sol": 0.0,
+          "t": "X"
+        },
+        {
+          "rot": 0.0,
+          "sol": 1.0,
+          "t": "I"
+        },
+        {
+          "rot": 2.0,
+          "sol": 0.0,
+          "t": "L"
+        }
+      ],
+      "w": 3.0
+    },
+    "gear_train": {
+      "available": [
+        8.0,
+        12.0,
+        16.0,
+        20.0
+      ],
+      "sol": [
+        12.0,
+        8.0
+      ],
+      "target_dir": 1.0,
+      "target_ratio": 1.5,
+      "use_idler": true
+    },
+    "rust_scrub": {
+      "strokes_needed": 20.0,
+      "threshold": 0.95
+    }
+  },
+  "rust_threshold": 0.95,
+  "shape_type": "engine_boss",
+  "snap_tolerance": 0.215,
+  "sub_puzzles": [
+    "rust_scrub",
+    "gear_train",
+    "circuit_route",
+    "balance_align"
+  ],
+  "test_run_anim": "orrery",
+  "title": "Cloud Engine Core"
+}

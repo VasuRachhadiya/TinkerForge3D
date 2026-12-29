@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-hdpi-v4_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-hdpi-v4/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-hdpi-v4_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-hdpi-v4/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxxhdpi-v4_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxxhdpi-v4/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-mdpi-v4_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-mdpi-v4/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xhdpi-v4_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xhdpi-v4/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxxhdpi-v4_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxxhdpi-v4/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxxhdpi-v4_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxxhdpi-v4/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-mdpi-v4_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-mdpi-v4/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxhdpi-v4_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxhdpi-v4/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xhdpi-v4_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xhdpi-v4/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxhdpi-v4_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxhdpi-v4/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xxhdpi-v4_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xxhdpi-v4/icon.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-xhdpi-v4_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-xhdpi-v4/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-hdpi-v4_icon_foreground.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-hdpi-v4/icon_foreground.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-mdpi-v4_icon_background.webp.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-mdpi-v4/icon_background.webp"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/mipmap-anydpi-v26_icon.xml.flat",
+        "source": "com.godot.game.app-debug-28:/mipmap-anydpi-v26/icon.xml"
+    },
+    {
+        "merged": "com.godot.game.app-standardDebug-25:/drawable_splash_icon.webp.flat",
+        "source": "com.godot.game.app-debug-28:/drawable/splash_icon.webp"
+    }
+]

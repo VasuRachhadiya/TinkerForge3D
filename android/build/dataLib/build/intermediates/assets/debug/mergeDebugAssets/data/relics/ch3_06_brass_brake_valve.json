@@ -1,0 +1,348 @@
+{
+  "accent_color": "#C85D3B",
+  "chapter": 3.0,
+  "chapter_theme": "Sky-Rail Express",
+  "coin_reward": 289,
+  "difficulty": 4.0,
+  "enamel_color": "#3F6452",
+  "id": "ch3_06_brass_brake_valve",
+  "index": 21.0,
+  "is_boss": false,
+  "par_time": 111.5,
+  "parts": [
+    {
+      "depends_on": [],
+      "id": "bolt_1",
+      "kind": "bolt",
+      "label": "Brass Bolt 1",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        0.481,
+        0.34,
+        0.481
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_2",
+      "kind": "bolt",
+      "label": "Brass Bolt 2",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        -0.481,
+        0.34,
+        0.481
+      ],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_3",
+      "kind": "bolt",
+      "label": "Brass Bolt 3",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        -0.481,
+        0.34,
+        -0.481
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.25,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "bolt_4",
+      "kind": "bolt",
+      "label": "Brass Bolt 4",
+      "material": "brass",
+      "order_layer": 0.0,
+      "pos": [
+        0.481,
+        0.34,
+        -0.481
+      ],
+      "requires_solvent": true,
+      "rust_level": 0.75,
+      "size": [
+        0.14,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "depends_on": [],
+      "id": "pin_lock",
+      "kind": "pin",
+      "label": "Tension Pin",
+      "material": "copper",
+      "order_layer": 0.0,
+      "pos": [
+        0.0,
+        0.42,
+        0.78
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.35,
+      "size": [
+        0.12,
+        0.22,
+        0.12
+      ]
+    },
+    {
+      "depends_on": [
+        "pin_lock"
+      ],
+      "id": "coil_spring",
+      "kind": "spring",
+      "label": "Mainspring Coil",
+      "material": "steel",
+      "order_layer": 1.0,
+      "pos": [
+        -0.52,
+        0.26,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.45,
+      "size": [
+        0.22,
+        0.28,
+        0.22
+      ]
+    },
+    {
+      "depends_on": [
+        "bolt_1",
+        "bolt_2",
+        "bolt_3",
+        "bolt_4"
+      ],
+      "id": "dome_glass",
+      "kind": "glass",
+      "label": "Crystal Dome",
+      "material": "glass",
+      "order_layer": 1.0,
+      "pos": [
+        0.0,
+        0.46,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.0,
+      "size": [
+        1.05,
+        0.48,
+        1.05
+      ]
+    },
+    {
+      "depends_on": [
+        "bolt_1"
+      ],
+      "id": "snap_clip",
+      "kind": "clip",
+      "label": "Retaining Clip",
+      "material": "copper",
+      "order_layer": 1.0,
+      "pos": [
+        0.56,
+        0.28,
+        -0.42
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.3,
+      "size": [
+        0.18,
+        0.1,
+        0.18
+      ]
+    },
+    {
+      "depends_on": [
+        "dome_glass",
+        "snap_clip"
+      ],
+      "id": "outer_plate",
+      "kind": "plate",
+      "label": "Enamel Faceplate",
+      "material": "enamel",
+      "order_layer": 2.0,
+      "pos": [
+        0.0,
+        0.22,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.85,
+      "size": [
+        1.22,
+        0.14,
+        1.22
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate",
+        "coil_spring"
+      ],
+      "id": "gear_drive",
+      "kind": "gear",
+      "label": "Primary Drive Gear",
+      "material": "brass",
+      "order_layer": 3.0,
+      "pos": [
+        -0.3,
+        0.18,
+        -0.14
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.8,
+      "size": [
+        0.48,
+        0.1,
+        0.48
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate"
+      ],
+      "id": "gear_output",
+      "kind": "gear",
+      "label": "Crown Output Gear",
+      "material": "copper",
+      "order_layer": 3.0,
+      "pos": [
+        0.34,
+        0.18,
+        0.16
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.72,
+      "size": [
+        0.38,
+        0.1,
+        0.38
+      ]
+    },
+    {
+      "depends_on": [
+        "outer_plate"
+      ],
+      "id": "esc_ring",
+      "kind": "dial",
+      "label": "Escapement Ring",
+      "material": "brass",
+      "order_layer": 3.0,
+      "pos": [
+        0.0,
+        0.3,
+        -0.34
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.65,
+      "size": [
+        0.42,
+        0.1,
+        0.42
+      ]
+    },
+    {
+      "depends_on": [
+        "gear_drive",
+        "gear_output",
+        "esc_ring"
+      ],
+      "id": "heart_core",
+      "kind": "core",
+      "label": "Relic Core",
+      "material": "brass",
+      "order_layer": 4.0,
+      "pos": [
+        0.0,
+        0.16,
+        0.0
+      ],
+      "requires_solvent": false,
+      "rust_level": 0.9,
+      "size": [
+        0.34,
+        0.24,
+        0.34
+      ]
+    }
+  ],
+  "puzzle_config": {
+    "gear_train": {
+      "available": [
+        10.0,
+        15.0,
+        20.0,
+        25.0
+      ],
+      "sol": [
+        20.0,
+        10.0
+      ],
+      "target_dir": 1.0,
+      "target_ratio": 2.0,
+      "use_idler": true
+    },
+    "rust_scrub": {
+      "strokes_needed": 18.0,
+      "threshold": 0.94
+    },
+    "tumbler_dial": {
+      "rings": [
+        {
+          "id": "outer",
+          "start": 6.0,
+          "target": 4.0
+        },
+        {
+          "id": "mid",
+          "start": 7.0,
+          "target": 2.0
+        },
+        {
+          "id": "inner",
+          "start": 6.0,
+          "target": 3.0
+        }
+      ],
+      "steps": 8.0
+    }
+  },
+  "rust_threshold": 0.94,
+  "shape_type": "valve",
+  "snap_tolerance": 0.24,
+  "sub_puzzles": [
+    "rust_scrub",
+    "tumbler_dial",
+    "gear_train"
+  ],
+  "test_run_anim": "steam",
+  "title": "Brass Brake Valve"
+}

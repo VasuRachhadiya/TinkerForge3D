@@ -1,0 +1,4 @@
+com.godot.game.fuseddeps
+string godot_project_name_string
+style GodotAppMainTheme
+style GodotAppSplashTheme

@@ -1,0 +1,34 @@
+# Godot 4.8 generated files
+.godot/
+*.translation
+
+# Exported builds & signing secrets
+builds/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+release.keystore.env
+.env
+!release.keystore.example.env
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Generated screenshots (keep curated ones in docs/ if wanted)
+reports/screenshots/*.tmp.png
+
+# Android Gradle intermediate caches & generated assets
+android/build/build/
+android/build/.gradle/
+android/build/assets/
+android/build/libs/
+android/build/res/
+android/build/assetPackInstallTime/src/main/assets/
+android/build/src/main/assets/
